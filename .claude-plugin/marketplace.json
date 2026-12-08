@@ -1,0 +1,14 @@
+{
+  "name": "charte-graphique",
+  "owner": {
+    "name": "jab pnj"
+  },
+  "plugins": [
+    {
+      "name": "charte-graphique",
+      "description": "Constitue une charte graphique et l'applique à la demande dans tous tes projets.",
+      "source": "./",
+      "category": "design"
+    }
+  ]
+}

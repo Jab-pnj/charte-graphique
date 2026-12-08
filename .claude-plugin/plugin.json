@@ -1,0 +1,10 @@
+{
+  "name": "charte-graphique",
+  "version": "1.0.0",
+  "description": "Constitue une charte graphique (couleurs, typos, composants, ton) et l'applique à la demande comme référence dans n'importe quel projet : tokens CSS/JSON, consignes CLAUDE.md, contrôle de conformité.",
+  "author": {
+    "name": "jab pnj"
+  },
+  "license": "MIT",
+  "keywords": ["charte-graphique", "design-tokens", "identite-visuelle", "accessibilite", "skills", "francais"]
+}
